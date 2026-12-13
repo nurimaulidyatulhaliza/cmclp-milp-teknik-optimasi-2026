@@ -1,4 +1,4 @@
-"Analisis Perbandingan Formulasi Model Replikasi dan Pengembangan pada Capacitated Maximal Covering Location Problem (CMCLP) Menggunakan Pendekatan Mixed Integer Linear Programming (MILP)"
+#"Analisis Perbandingan Formulasi Model Replikasi dan Pengembangan pada Capacitated Maximal Covering Location Problem (CMCLP) Menggunakan Pendekatan Mixed Integer Linear Programming (MILP)"
 
 Proyek Ujian Akhir Semester (UAS) Mata Kuliah **Teknik Optimasi**  
 Program Studi **S1 Sains Data (Angkatan 2024)** — Universitas Negeri Surabaya  
